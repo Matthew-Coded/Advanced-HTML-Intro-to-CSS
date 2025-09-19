@@ -3,7 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Advanced HTML</title>
+    <link rel="stylesheet" href="/style.css">
+    <style>
+        a {
+            color: green;
+        }
+
+        p {
+            color: blue;
+        }
+
+
+    </style>
 </head>
 <body>
     <head>
@@ -22,6 +34,12 @@
     </head>
     
     <main>
+        <!-- Inline Styling -->
+        <p style="color: red;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis, rem?</p>
+        <p>Lorem ipsum dolor sit amet.</p>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
+        <p>3. ID => Class => Element => External => 2. Internal => 1. Inline</p>
+
         <form action="">
             <fieldset>
                 <legend></legend>
@@ -34,8 +52,8 @@
                     <input type="email" id="email">
                 </div>
                 <div>
-                    <label for="password">Password:</label>
-                    <input type="password" id="password">
+                    <label for="password" class="password">Password:</label>
+                    <input type="password" id="password" class="password">
                 </div>
             </fieldset>
             <fieldset>
@@ -84,7 +102,7 @@
         </form>
 
         <table>
-            <caption>Calendar</caption>
+            <caption class="bg-green">Calendar</caption>
 
             <thead>
                 <tr>
@@ -96,7 +114,7 @@
                 </tr>
             </thead>
 
-            <tbody>
+            <tbody class="bg-green">
                 <tr>
                     <th scope="row">Week 1</th>
                     <td>present</td>
@@ -131,6 +149,17 @@
             </tbody>
 
         </table>
+
+        <ul class="bg-green">
+            <li class="bg-green">Sat</li>
+            <li class="bg-green">Sun</li>
+            <li class="bg-green">Mon</li>
+            <li class="bg-green">Tues</li>
+            <li class="bg-green">Wed</li>
+        </ul>
+
+        <h2>The Box</h2>
+        <p id="box">Lorem ipsum dolor sit amet.</p>
     </main>
 
     <footer>

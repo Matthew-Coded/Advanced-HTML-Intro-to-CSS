@@ -1,0 +1,72 @@
+/* External Styling */
+* {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    /* background: #2A7B9B;
+    background: linear-gradient(90deg, rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%); */
+    background-image: url(assets/sebastien-gabriel--IMlv9Jlb24-unsplash.jpg);
+    background-size: cover;
+}
+
+label {
+    color: purple;
+    background-color: lightpink;
+}
+
+/* Pseudoclass: styling an element at a specific state */
+label:hover {
+    background-color: grey;
+}
+
+#email {
+    background-color: orange;
+}
+
+.password {
+    background-color: blueviolet;
+    color: white;
+}
+
+.bg-green {
+    background-color: green;
+}
+
+#id:visited {
+    color: orange;
+}
+
+p {
+    display: inline-block;
+    border: 1px black solid;
+    width: 300px;
+}
+
+li {
+    font-weight: 800;
+}
+
+#box {
+    border: 2px solid black;
+    width: 80px;
+    height: 80px;
+    padding: 10px 20px;
+    margin: 100px 200px;
+    background-color: lightgray;
+}
+
+/* Navbar */
+header {
+    background-color: lightgray;
+}
+
+nav {
+    display: inline-block;
+    margin-left: 100px;
+}
+
+.btns {
+    display: inline-block;
+    margin-left: 300px;
+}
